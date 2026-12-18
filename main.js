@@ -1,5 +1,5 @@
 var inquirer = require('inquirer');
-var fs = require('file-system');
+var fs = require('fs');
 var basicCard = require('./BasicCard.js');
 var clozeCard = require('./ClozeCard.js');
 var viewCards = require('./flashCards.js');
